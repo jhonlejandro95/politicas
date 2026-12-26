@@ -1,0 +1,26 @@
+@font-face{font-family:Figtree;src:url(Figtree-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(Figtree-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Bricolage;src:url(BricolageGrotesque-ExtraBold.ttf);font-weight:800;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#EDF4F1;color:#0E2B29;font:400 18px/1.55 Figtree,system-ui,sans-serif}
+h1,h2{font-family:Bricolage,Figtree,sans-serif;font-weight:800;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,68px);margin:0 0 16px}
+h2{font-size:26px;margin:40px 0 10px}
+h3{font-size:20px;margin:0 0 4px}
+a{color:#0B4F4A}
+a:focus-visible{outline:3px solid #FFC247;outline-offset:3px}
+.portada{background:#0B4F4A;color:#fff}
+.portada .marco{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-block:64px 72px}
+.portada .texto{flex:1 1 380px}
+.portada img{flex:0 1 360px;width:100%;max-width:360px;height:auto}
+.portada p{font-size:20px;color:#D5EBE6;max-width:34em;margin:0 0 12px}
+.portada strong{color:#FFC247;font-weight:600}
+.marco{max-width:1080px;margin:0 auto;padding-inline:24px}
+.puntos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px 40px;padding-block:56px}
+.puntos p{margin:0}
+.datos{background:#fff;border-radius:28px;padding:32px;margin-bottom:56px}
+.datos h2{margin-top:0}
+.politica{max-width:44em;margin:0 auto;padding:48px 24px 32px}
+.politica h1{font-size:clamp(34px,6vw,48px)}
+.politica li{margin-bottom:8px}
+footer{border-top:1px solid #C5D7D2;padding-block:24px 40px;font-size:16px}
